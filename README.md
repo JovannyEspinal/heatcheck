@@ -1,5 +1,7 @@
 # Heatcheck
 
+https://github.com/user-attachments/assets/41bd3eef-929a-449a-9a92-463c621a9aaa
+
 A learning project I built while exploring agentic AI. Combines [Camel-AI's OASIS](https://github.com/camel-ai/oasis) for social simulation with [Andrej Karpathy's autoresearch](https://github.com/karpathy/autoresearch) pattern to make something actually useful — paste a tweet, describe your audience, and it runs it through 100 synthetic personas before you post.
 
 Good excuse to get function calling, the OpenAI API, and FastAPI SSE all working together in something real.
